@@ -1,0 +1,88 @@
+body {
+  background-color: cornflowerblue;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  width: 100%;
+  min-height: 100vh;
+}
+.container {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-areas: "header header header" "baner baner baner" "off1 off2 off3" "sell sell sell";
+}
+.box {
+  border: 2px solid black;
+  border-radius: 4px;
+  font-size: 20px;
+  color: #ffff;
+  background-color: rgb(7, 206, 170);
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  padding: 50px;
+}
+.header {
+  margin-top: 30px;
+  grid-area: header;
+}
+.baner {
+  grid-area: baner;
+}
+.off1 {
+  grid-area: off1;
+}
+.off2 {
+  grid-area: off2;
+}
+.off3 {
+  grid-area: off3;
+}
+.sell {
+  background-color: blueviolet;
+  grid-area: sell;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-areas: "products1 products2 products3 products4" "products5 products6 products7 products8";
+}
+.sell > * {
+  background-color: burlywood;
+  color: black;
+}
+.products1 {
+  grid-area: products1;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+.products2 {
+  grid-area: products2;
+  margin-top: 10px;
+}
+.products3 {
+  grid-area: products3;
+  margin-top: 10px;
+}
+.products4 {
+  grid-area: products4;
+  margin-top: 10px;
+  margin-right: 10px;
+}
+.products5 {
+  margin-bottom: 10px;
+  margin-left: 10px;
+  grid-area: products5;
+}
+.products6 {
+  margin-bottom: 10px;
+  grid-area: products6;
+}
+.products7 {
+  margin-bottom: 10px;
+  grid-area: products7;
+}
+.products8 {
+  margin-bottom: 10px;
+  margin-right: 10px;
+  grid-area: products8;
+}
